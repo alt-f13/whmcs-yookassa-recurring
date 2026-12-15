@@ -1,0 +1,13 @@
+{
+    "name": "alt-f13/whmcs-yookassa-recurring",
+    "description": "YooKassa (ЮKassa) recurring card payments gateway for WHMCS",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.0",
+        "yoomoney/yookassa-sdk-php": "^3.0"
+    },
+    "config": {
+        "vendor-dir": "modules/gateways/yookassarecurring/vendor"
+    }
+}
