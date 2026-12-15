@@ -69,13 +69,6 @@ modules/gateways/
 └── callback/yookassarecurring.php   # обработчик вебхуков
 ```
 
-## Скриншоты
-
-<!-- Добавьте снимки из тестового магазина в docs/screenshots/ -->
-| Виджет оплаты | Сохранённая карта | Транзакция в админке |
-|---|---|---|
-| ![](docs/screenshots/widget.png) | ![](docs/screenshots/paymethod.png) | ![](docs/screenshots/admin.png) |
-
 ## Ограничения
 
 - Только рубли и только банковские карты (СБП и ЮMoney для автоплатежей не подключены).
